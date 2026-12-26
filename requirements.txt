@@ -1,0 +1,2 @@
+# The original that run.py compares with
+inflect==7.6.0
